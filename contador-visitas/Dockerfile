@@ -10,6 +10,8 @@ COPY start.sh .
 
 RUN apt-get update && apt-get install -y \
     redis-server \
+    gcc \
+    g++ \
     && rm -rf /var/lib/apt/lists/*
 
 RUN pip install --no-cache-dir -r requirements.txt
